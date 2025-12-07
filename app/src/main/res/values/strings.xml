@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">My Room Database App</string>
+    <string name="title_activity_add_profile">AddProfileActivity</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <string name="update_profile">UPDATE PROFILE</string>
+    <string name="mobile">Mobile</string>
+    <string name="enter_mobile_number">Enter Mobile Number</string>
+    <string name="save_profile">SAVE PROFILE</string>
+    <string name="enter_district">Enter District</string>
+    <string name="enter_date_of_birth">Enter Date of Birth</string>
+    <string name="enter_profile_name">Enter Profile Name</string>
+    <string name="enter_profile_email">Enter Profile Email</string>
+</resources>

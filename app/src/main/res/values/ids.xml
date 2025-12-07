@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="profileNameEt" type="id" />
+    <item name="profileEmailEt" type="id" />
+    <item name="profileDOBEt" type="id" />
+    <item name="profileDistrictEt" type="id" />
+    <item name="profilemobileEt" type="id" />
+    <item name="profileListBtn" type="id" />
+    <item name="userNameTxt" type="id" />
+    <item name="userEmailTxt" type="id" />
+    <item name="userDOBTxt" type="id" />
+    <item name="userDistritTxt" type="id" />
+    <item name="userMobileTxt" type="id" />
+    <item name="deleteBtn" type="id" />
+    <item name="profileRecyclerView" type="id" />
+    <item name="addProfileBtn" type="id" />
+</resources>
